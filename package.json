@@ -1,0 +1,17 @@
+{
+  "name": "restore-app",
+  "version": "1.0.0",
+  "description": "software used for tests training",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "test": "jest"
+  },
+  "author": "Restore",
+  "license": "MIT",
+  "dependencies": {
+    "next": "^15.5.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}
